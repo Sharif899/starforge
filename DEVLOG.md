@@ -15,6 +15,6 @@ Registered solo for Tripothon on 16 December 2026, free plan, no card. Generated
 3. Golden star shard: https://studio.tripo3d.ai/workspace/generate/85bb6419-c75b-47f6-9104-7f1bf69b7bfb
 4. Floating island sky forge: https://studio.tripo3d.ai/workspace/generate/88c92f0b-079b-4a01-8f21-bba506303d39
 
-Next step: record true live gameplay and the final Beyond Chapter Zero trailer, post the devlog, submit after submissions open on 1 January 2027, then complete peer reviews. Deadline 31 January 2027 at 16:59 WAT.
+Final gameplay video recorded 16 December 2026 from the production build, live file hashes verified identical to the deployed site, route collects 6 shards and wakes all 3 switches. Final 45 second Beyond Chapter Zero trailer finished with current gameplay labelled and future concept shots labelled. Devlog post published on X: https://x.com/0xNinofi/status/2133050988470603923 Next step: submit after submissions open on 1 January 2027, then complete peer reviews. Deadline 31 January 2027 at 16:59 WAT.
 
 AI tools disclosure: Muse assisted with code, tests and documentation. 3D asset concepts generated with Tripo Studio (Tripo AI) on the free plan, public assets, attribution retained here and in the game page. No earlier playable project or third party game code was reused.

@@ -30,10 +30,10 @@ Registration: solo, team name Starforge, free plan, no card, confirmed submitted
 - [x] Integrated floating island Tripo preview, attribution and four asset links into the game page
 - [x] Playable HTML game
 - [x] HTML ZIP package created, starforge.zip
-- [ ] Final gameplay demo video under 100 MB showing actual browser play. Draft simulation video exists at media/gameplay-draft.mp4, 30 seconds, replace with live recording
-- [ ] Final Beyond Chapter Zero trailer. Draft exists at media/trailer-draft.mp4, 45 seconds, future concept labelled, replace opening with live gameplay
+- [x] Final gameplay demo video under 100 MB showing actual browser play, media/gameplay.mp4, 23 seconds, recorded 16 December 2026 from the production build with live file hashes verified, route collects 6 shards and wakes 3 switches
+- [x] Final Beyond Chapter Zero trailer, media/trailer.mp4, 45 seconds, opening is current gameplay labelled on screen, future concept shots labelled on screen
 - [x] Cover image, media/cover.png
-- [ ] Devlog social post links
+- [x] Devlog social post published on X: https://x.com/0xNinofi/status/2133050988470603923
 - [x] Final description draft with implemented features and security protections below
 - [ ] Submit on Tripo Studio event page after submissions open
 - [ ] Verify submitted entry as a judge
