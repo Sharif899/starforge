@@ -1,6 +1,10 @@
 # Starforge submission checklist
 
-Stage: built locally and tested. Not joined, not deployed, not submitted. Registration and Tripo generation need Sherif sign in. Final submission opens 1 January 2027.
+Stage: registered solo, built, tested, pushed to GitHub and deployed live. Not yet submitted. Final submission opens 1 January 2027, deadline 31 January 2027 at 16:59 WAT. Peer reviews are required after a valid submission.
+
+Live game: https://starforgechapterzero.vercel.app
+GitHub: https://github.com/Sharif899/starforge
+Registration: solo, team name Starforge, free plan, no card, confirmed submitted 16 December 2026. Applied for 25000 Studio credits in the registration, outcome not yet shown.
 
 ## Official rules checked 16 December 2026
 
@@ -20,17 +24,17 @@ Stage: built locally and tested. Not joined, not deployed, not submitted. Regist
 
 ## Required items
 
-- [ ] Sherif signs in to Tripo Studio and registers solo
-- [ ] Generate Tripo assets on free plan, confirm no card is requested
-- [ ] Save Tripo screenshots and asset links as usage proof
-- [ ] Integrate final Tripo asset images or model previews into the game presentation
+- [x] Sherif signed in to Tripo Studio and registered solo, free, no card
+- [x] Generated four Tripo assets on free plan, 160 credits total, no card requested
+- [x] Saved Tripo asset links and registration proof, see assets/tripo/README.md
+- [x] Integrated floating island Tripo preview, attribution and four asset links into the game page
 - [x] Playable HTML game
 - [x] HTML ZIP package created, starforge.zip
 - [ ] Final gameplay demo video under 100 MB showing actual browser play. Draft simulation video exists at media/gameplay-draft.mp4, 30 seconds, replace with live recording
 - [ ] Final Beyond Chapter Zero trailer. Draft exists at media/trailer-draft.mp4, 45 seconds, future concept labelled, replace opening with live gameplay
 - [x] Cover image, media/cover.png
 - [ ] Devlog social post links
-- [ ] Final description with implemented features and security protections
+- [x] Final description draft with implemented features and security protections below
 - [ ] Submit on Tripo Studio event page after submissions open
 - [ ] Verify submitted entry as a judge
 - [ ] Complete assigned peer reviews
@@ -47,6 +51,12 @@ Open the live game, choose Pro, press Start Chapter Zero, move with WASD, collec
 
 Complete win and lose loop, three sky zones, scrolling camera, minimap, 12 shards, 3 switches, locked portal, guardian patrol and chase AI, health and knockback, dash cooldown, combo scoring, three difficulties, keyboard and touch controls, pause, optional sound, reduced motion support, local best score and no runtime dependencies.
 
+Tripo proof and attribution: 3D asset concepts generated with Tripo Studio (Tripo AI) on the free plan, public assets, attribution retained here and in the game page.
+1. Hero keeper: https://studio.tripo3d.ai/workspace/generate/339b7ff2-7bce-4b5d-ab4f-c7ebb05a836c
+2. Stone guardian: https://studio.tripo3d.ai/workspace/generate/c0f99279-0d02-49b0-8089-b06db5cec360
+3. Golden star shard: https://studio.tripo3d.ai/workspace/generate/85bb6419-c75b-47f6-9104-7f1bf69b7bfb
+4. Floating island sky forge: https://studio.tripo3d.ai/workspace/generate/88c92f0b-079b-4a01-8f21-bba506303d39
+
 Security, tight by design: strict Content Security Policy, no backend or personal data, no eval or unsafe HTML injection, clamped input, capped frame time, and size capped checksum verified local best score. Honest limit: local checksum is tamper evidence, not server anti cheat.
 
 
@@ -58,5 +68,6 @@ Security, tight by design: strict Content Security Policy, no backend or persona
 - Gemini found sound label desync after audio failure, older browser roundRect risk and pointer capture loss. Verified and fixed.
 - Groq review returned empty, not claimed as a completed review.
 - Copilot binary was not available in this environment, not claimed.
-- GitHub repository creation through the connector returned 403 Resource not accessible by integration. Parent browser should create public repo Sharif899/starforge, then push these files and verify raw README.
-- Vercel direct deployment returned 403 for scope sharif899s-projects and asked for team access approval. Parent browser should approve or deploy through the signed in Vercel route, then verify the live game.
+- GitHub public repo Sharif899/starforge created and pushed, raw files verified.
+- Vercel project starforgechapterzero deployed to production and verified live at https://starforgechapterzero.vercel.app
+- Tripo integration second check 16 December 2026: Gemini verified the preview image path and external asset links work under the page Content Security Policy, no real bug found. Codex review timed out with no output and is not claimed.

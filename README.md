@@ -35,7 +35,19 @@ Honest limit: the checksum detects casual local tampering. It is not a server ve
 
 ## Tripo use
 
-Tripo Studio asset prompts, proof checklist and final asset links are in assets/tripo/README.md. The game code is new for this jam, started 16 December 2026. No earlier playable project was reused.
+Registered solo for Tripothon on 16 December 2026 on the free plan, no card. Four public Tripo Studio assets were generated for the hero keeper, stone guardian, golden star shard and floating island sky forge. The island preview is integrated in the game page, and full prompts, proof and links are in assets/tripo/README.md.
+
+1. Hero keeper: https://studio.tripo3d.ai/workspace/generate/339b7ff2-7bce-4b5d-ab4f-c7ebb05a836c
+2. Stone guardian: https://studio.tripo3d.ai/workspace/generate/c0f99279-0d02-49b0-8089-b06db5cec360
+3. Golden star shard: https://studio.tripo3d.ai/workspace/generate/85bb6419-c75b-47f6-9104-7f1bf69b7bfb
+4. Floating island sky forge: https://studio.tripo3d.ai/workspace/generate/88c92f0b-079b-4a01-8f21-bba506303d39
+
+3D asset concepts generated with Tripo Studio (Tripo AI) on the free plan, public assets, attribution retained here and in the game page.
+
+Live game: https://starforgechapterzero.vercel.app
+GitHub: https://github.com/Sharif899/starforge
+
+The game code is new for this jam, started 16 December 2026. No earlier playable project was reused. Final submission opens 1 January 2027 and closes 31 January 2027 at 16:59 WAT.
 
 ## Tests
 
