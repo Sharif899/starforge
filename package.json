@@ -1,0 +1,10 @@
+{
+  "name": "starforge",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Starforge, a solo browser adventure. Restore a broken sky forge.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  }
+}

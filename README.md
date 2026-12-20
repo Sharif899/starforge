@@ -1,5 +1,7 @@
 # Starforge
 
+[![CI](https://github.com/Sharif899/starforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Sharif899/starforge/actions/workflows/ci.yml)
+
 Starforge is a new solo browser adventure built for Tripothon S1.5 Game Jam Chapter Zero, Action and Adventure track.
 
 Restore a broken sky forge in a three to five minute Chapter Zero. Explore three sky zones, collect 12 star shards, wake 3 switches, outrun guardian patrols that chase when you come close, build a combo, dash through danger and enter the portal before the dawn window closes.
@@ -53,10 +55,22 @@ The game code is new for this jam, started 16 December 2026. No earlier playable
 
 Run:
 
-node --test tests/core.test.js
+npm test
 
 The suite covers objectives, movement, dash, guardian behaviour, win and lose states, timer handling, hostile input and saved score tampering.
 
 ## Licence
 
 MIT
+
+## Proof
+
+The test suite holds 25 automated tests, verified passing locally on 20 December 2026 with `npm test`. Continuous integration runs the same suite plus a syntax check on every push and pull request, so the badge above is the live result, not a claim.
+
+## Contributing
+
+Contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), pick an issue labelled good first issue, and read the [Code of Conduct](CODE_OF_CONDUCT.md). Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
