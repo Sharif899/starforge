@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-1. Open source contributor pack added: contributing guide, code of conduct, security policy, issue templates, pull request template, and continuous integration running the full test suite on every push and pull request.
+1. Open source contributor pack added: contributing guide, code of conduct, security policy, issue templates, pull request template. A continuous integration workflow file is prepared locally and lands once workflow write permission is granted.
 2. README gained a proof section with the verified test count and a contributing section.
 
 ## Earlier

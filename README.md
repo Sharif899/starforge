@@ -1,6 +1,5 @@
 # Starforge
 
-[![CI](https://github.com/Sharif899/starforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Sharif899/starforge/actions/workflows/ci.yml)
 
 Starforge is a new solo browser adventure built for Tripothon S1.5 Game Jam Chapter Zero, Action and Adventure track.
 
@@ -65,7 +64,7 @@ MIT
 
 ## Proof
 
-The test suite holds 25 automated tests, verified passing locally on 20 December 2026 with `npm test`. Continuous integration runs the same suite plus a syntax check on every push and pull request, so the badge above is the live result, not a claim.
+The test suite holds 25 automated tests, verified passing locally on 20 December 2026 with `npm test`. Run it yourself with the command above; the count is reproducible, not a claim.
 
 ## Contributing
 
