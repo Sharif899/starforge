@@ -1,6 +1,8 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { readFileSync } = require("node:fs");
+const { runInNewContext } = require("node:vm");
 const core = require("../core.js");
 
 test("creates a complete chapter", () => {
@@ -129,4 +131,77 @@ test("guardian collision is checked after movement", () => {
   game.player.y = guardian.y;
   core.step(game,{},.05);
   assert.equal(game.player.health,2);
+});
+
+// Pause belongs to the browser loop. Run it with a manual clock and no display.
+function movingGame() {
+  const window = new EventTarget();
+  const elements = {};
+  const ctx = {
+    createLinearGradient: () => ({addColorStop() {}}),
+    save() {}, restore() {}, translate() {}, rotate() {}, setLineDash() {},
+    beginPath() {}, moveTo() {}, bezierCurveTo() {}, lineTo() {}, closePath() {},
+    arc() {}, ellipse() {}, rect() {}, fill() {}, stroke() {}, fillRect() {}, fillText() {}
+  };
+  elements.game = {width:1280, height:720, getContext:() => ctx};
+  elements.overlay = {classList:{add() {}}};
+  let state, frame, now = 0;
+  window.matchMedia = () => ({matches:false});
+  window.StarforgeCore = {
+    ...core,
+    createGame(options) {
+      state = core.createGame(options);
+      return state;
+    }
+  };
+  runInNewContext(readFileSync(require.resolve("../game.js"), "utf8"), {
+    window,
+    document:{getElementById: id => elements[id] ??= new EventTarget()},
+    localStorage:{getItem:() => null},
+    performance:{now:() => now},
+    requestAnimationFrame(callback) { frame = callback; }
+  });
+  const click = id => elements[id].dispatchEvent(new Event("click"));
+  const keyDown = key => window.dispatchEvent(Object.assign(new Event("keydown"), {key}));
+  click("start");
+  keyDown("ArrowRight");
+  return {
+    get state() { return state; },
+    click, keyDown,
+    tick() { now += 20; frame(now); }
+  };
+}
+
+test("P freezes time and player movement with a direction held", () => {
+  const game = movingGame();
+  const initial = structuredClone(game.state);
+  game.tick();
+  assert.equal(game.state.status, "playing");
+  assert.ok(game.state.elapsed > initial.elapsed);
+  assert.ok(game.state.timeLeft < initial.timeLeft);
+  assert.ok(game.state.player.x > initial.player.x);
+
+  const before = structuredClone(game.state);
+  game.keyDown("p");
+  game.tick();
+  game.tick();
+  assert.deepEqual(game.state, before);
+});
+test("the pause button resumes on the next uninterrupted step", () => {
+  const game = movingGame();
+  const uninterrupted = movingGame();
+  game.tick();
+  uninterrupted.tick();
+  game.click("pause");
+  game.tick();
+  assert.deepEqual(game.state, uninterrupted.state);
+
+  const before = structuredClone(game.state);
+  game.click("pause");
+  game.tick();
+  uninterrupted.tick();
+  assert.ok(game.state.elapsed > before.elapsed);
+  assert.ok(game.state.timeLeft < before.timeLeft);
+  assert.ok(game.state.player.x > before.player.x);
+  assert.deepEqual(game.state, uninterrupted.state);
 });
